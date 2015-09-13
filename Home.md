@@ -48,7 +48,13 @@ gradleに依存モジュールを設定
 ```
 
 postgresqlはvagrantで立ち上げようとしたので、ググってこちらから設定ファイルを入手  
+
 [PgBox - easy postgresql server get up and go](http://www.pgdevbox.com/)
+
+こっちの方が本家postgresql推奨？？
+
+[pg-app-dev-vm/Vagrantfile at master · jackdb/pg-app-dev-vm](https://github.com/jackdb/pg-app-dev-vm/blob/master/Vagrantfile)
+
 
 ```
 curl http://www.pgdevbox.com/Vagrantfile -o Vagrantfile
