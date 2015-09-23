@@ -71,3 +71,18 @@ flywayは内部でSchemaのバージョンを管理しているため、差異�
 ```
 gradle flywayClean flywayMigrate
 ```
+
+### H2のJDCB URLサンプル
+
+こんなのでいいのかな？？
+
+[H2 JDBC Driver and URL Information](http://razorsql.com/docs/help_h2.html)
+
+- H2 Server JDBC Driver
+    - DRIVER CLASS: org.h2.Driver 
+    - DRIVER LOCATION: Enter the location of the jar file containing the H2 JDBC Driver 
+    - JDBC URL FORMAT: `jdbc:h2:tcp://<host>/<database>`
+- H2 Embedded JDBC Driver 
+    - DRIVER CLASS: org.h2.Driver 
+    - DRIVER LOCATION: Enter the location of the jar file containing the H2 JDBC Driver 
+    - JDBC URL FORMAT: `jdbc:h2:file:<filepath>`
