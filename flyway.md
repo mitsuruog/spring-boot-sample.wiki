@@ -1,12 +1,36 @@
 # Flyway
 
-起動コマンド
+## 初期設定
+
+本家を参照。
+
+[Gradle - First Steps - Flyway • Database Migrations Made Easy.](http://flywaydb.org/getstarted/firststeps/gradle.html)
+
+Gradleに依存関係を追加して、Grable用のプラグインを追加すると、既存の`build.gradle`ファイルにflyway用のGradleタスクが追加される。
+
+```
+Flyway tasks
+------------
+flywayBaseline - Baselines an existing database, excluding all migrations up to and including baselineVersion.
+flywayClean - Drops all objects in the configured schemas.
+flywayInfo - Prints the details and status information about all the migrations.
+flywayInit - Baselines an existing database, excluding all migrations up to and including baselineVersion.
+flywayMigrate - Migrates the schema to the latest version.
+flywayRepair - Repairs the Flyway metadata table.
+flywayValidate - Validates the applied migrations against the ones available on the classpath.
+```
+
+## 起動コマンド
+
+基本的にはこれを常に使うイメージ。
 
 ```
 gradle flywayMigrate
 ```
 
 ## トラブル
+
+初回セットアップなどトラブルがあったものを追記。
 
 ### デバックなどでDBが利用中
 
