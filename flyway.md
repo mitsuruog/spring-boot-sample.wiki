@@ -55,7 +55,7 @@ Execution failed for task ':flywayMigrate'.
   Unable to determine URL for classpath location: db/migration (ClassLoader: java.net.URLClassLoader@2ab5afc7)
 ```
 
-Spring boot の場合、`resources/db/migration`なので、確認すること
+Spring boot の場合、`resources/db/migration`なので、SQLが格納されているパスを確認すること
 
 ### Schemaのバージョン差異
 
