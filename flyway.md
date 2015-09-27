@@ -86,3 +86,13 @@ gradle flywayClean flywayMigrate
     - DRIVER CLASS: org.h2.Driver 
     - DRIVER LOCATION: Enter the location of the jar file containing the H2 JDBC Driver 
     - JDBC URL FORMAT: `jdbc:h2:file:<filepath>`
+
+### flywayMigrateしたDBが「.mv.db」なんだけど・・・
+
+[java - Why is my embedded h2 program writing to a .mv.db file - Stack Overflow](http://stackoverflow.com/questions/23806471/why-is-my-embedded-h2-program-writing-to-a-mv-db-file)
+
+次のオプションを接続URLに付けなければ、デフォルトでMVStore storageに格納されるっぽい。
+
+```
+;MV_STORE=FALSE;MVCC=FALSE
+```
